@@ -2,7 +2,8 @@ import { defineConfig } from 'vitepress'
 
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
-  title: "Ezinne Orekie | Professional Portfolio",
+ base: '/is117-portfolio-ezinne/',
+title: "Ezinne Orekie | Professional Portfolio",
   description: "A student portfolio showcasing my projects, creative work, research, and developing digital skills.",
   themeConfig: {
     // https://vitepress.dev/reference/default-theme-config
