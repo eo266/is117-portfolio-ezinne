@@ -22,3 +22,21 @@ features:
 This portfolio presents my academic journey, selected projects, research activities, and developing professional skills.
 
 It reflects my learning, creativity, and commitment to continuous improvement.
+
+## Compare Portfolio Approaches
+
+I developed two portfolio layouts to compare how visitors experience and find information.
+
+### Build A — Project-First
+This approach highlights projects and evidence of my work first.
+
+[View Build A: Project-First Portfolio](./build-a/)
+
+### Build B — Story-First
+This approach introduces my professional interests and developing skills before presenting my projects.
+
+[View Build B: Story-First Portfolio](./build-b/)
+
+## Portfolio Design Reflection
+
+The project-first approach helps visitors locate evidence of my work quickly. The story-first approach provides more background about my interests and development. Comparing both approaches will help me decide how to organize my final portfolio for its intended audience.
