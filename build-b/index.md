@@ -10,15 +10,15 @@ My goal is to build a career in Information Technology, applying my developing t
 
 Welcome to my professional portfolio.
 
-My interests include education, leadership, research, communication, and the use of technology to support learning and problem-solving. I am continually developing my knowledge and skills through academic work, collaborative projects, and practical digital experiences.
+My interests include information technology, cybersecurity, databases, programming, and using digital tools to solve practical problems. I am continually developing my knowledge and skills through academic coursework, collaborative projects, and practical digital experiences.
 
 This portfolio tells the story of my learning journey. It introduces my interests, highlights the skills I am developing, and presents selected projects that demonstrate my work and progress.
 
 ## My Professional Interests
 
-### Education and Leadership
+### Information Technology and Digital Systems
 
-I am interested in educational leadership, professional development, inclusive learning environments, and the role of leadership in improving educational experiences.
+I am interested in how information systems are designed, maintained, and protected. I want to continue building practical knowledge of databases, programming, cybersecurity, and troubleshooting through coursework and hands-on projects.
 
 ### Research and Critical Thinking
 
