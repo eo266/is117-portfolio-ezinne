@@ -1,5 +1,11 @@
 # Build B: Story-First Professional Portfolio
 
+## Target Professional Role
+
+**Aspiring School Principal and Educational Leader**
+
+My goal is to become a school principal and educational leader. This portfolio presents my academic preparation, leadership interests, project experience, and developing professional capabilities as I prepare for a future school leadership position.
+
 ## Welcome — My Professional Journey
 
 Welcome to my professional portfolio.
