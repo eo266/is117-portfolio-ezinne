@@ -38,7 +38,20 @@ This case study will document the business concept, the work completed by the gr
 - [View the shared Thrill Pass repository](https://github.com/ezinneorekie266/is117-thrillpass)
 - [Read my Competitor and Reference Website Analysis](https://github.com/ezinneorekie266/is117-thrillpass/blob/main/docs/research/competitor-analysis.md)
 
-My individual contribution: I researched and compared three digital platforms for Thrill Pass: GetYourGuide and Viator as direct marketplaces for tours, activities, and experiences, and Groupon as an adjacent reference for local activities and promotional offers. I documented and reviewed the research using official sources, including GetYourGuide’s Spring Release 2026 press-center article and official Viator and Groupon pages accessed November 15, 2026. I also coordinated peer feedback and verification. The research focused initially on New Jersey and nearby New York and was based on website observations and published information; it did not include customer interviews, usability testing, or actual bookings.
+### My Individual Contribution
+
+**My role: Competitor and reference-platform research.**
+
+I independently researched and compared three digital platforms for Thrill Pass:
+
+- **GetYourGuide and Viator:** Direct marketplaces for tours, activities, and experiences.
+- **Groupon:** An adjacent reference for local activities and promotional offers.
+
+I documented and reviewed the findings using official sources, including GetYourGuide's Spring Release 2026 article and official Viator and Groupon pages accessed November 15, 2026.
+
+I also coordinated peer feedback and verification. The research initially focused on New Jersey and nearby New York.
+
+**Scope of my work:** This contribution involved website research, comparison, and documentation. It did not include customer interviews, usability testing, or actual bookings.
 
 
 ### 3. Professional Portfolio Website
