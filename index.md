@@ -4,15 +4,13 @@ layout: home
 hero:
   name: "Ezinne Orekie"
   text: "Professional Portfolio"
-  tagline: "A collection of my academic projects, research, creative work, and developing digital skills."
+  tagline: "An aspiring IT professional building practical skills in digital technology, programming, databases, and problem-solving through academic and collaborative projects."
 
 features:
-  - title: "Academic Projects"
-    details: "Explore projects completed through my academic coursework and learning experiences."
-
+  - title: "IT and Digital Projects"
+    details: "Explore my individual and collaborative projects involving website creation, digital design, documentation, and technology tools."
   - title: "Research and Analysis"
     details: "Discover my research activities, findings, and approaches to solving problems."
-
   - title: "Digital Skills"
     details: "Explore my developing skills in technology, digital tools, and creative problem-solving."
 ---
