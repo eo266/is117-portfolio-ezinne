@@ -68,9 +68,10 @@ The project demonstrates my developing skills in website organization, documenta
 
 ## Résumé
 
-**Status:** Draft planned; not yet published.
+**Status:** Available for viewing and download.
 
-A résumé will be added to provide a concise overview of my education, experience, skills, and selected projects.
+[View or download my IT résumé (PDF)](https://eo266.github.io/is117-portfolio-ezinne/Ezinne_Amaka_Orekie_Resume_Updated_2027.pdf)
+
 
 ## Professional Profiles
 
@@ -87,5 +88,4 @@ AI assistance supported the process; it does not replace my responsibility for t
 
 ## Next Steps
 
-I plan to add the résumé, verify my LinkedIn profile link, document my individual Thrill Pass contributions, and continue improving both portfolio layouts.
-
+My next steps are to verify my LinkedIn profile link and continue improving both portfolio layouts.
