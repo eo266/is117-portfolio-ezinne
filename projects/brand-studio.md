@@ -40,3 +40,74 @@ Comparing the three clothing brands helped me understand that successful brandin
 - [Nike. (n.d.). Men's Shirts & T-Shirts](https://www.nike.com/w/mens-tops-t-shirts-9om13znik1/)
 
 - [Patagonia. (n.d.). Men's T-Shirts](https://www.patagonia.com/shop/mens/tops/t-shirts)
+
+## Review 1 Research Revision — Dated Sources and Brand Comparison
+
+### Research Focus
+
+This additional research compares two clothing brands, Nike and UNIQLO UT, to examine how T-shirts communicate identity, culture, creativity, and personal expression. Three dated official sources were reviewed: one from Nike and two from UNIQLO.
+
+### 1. Original Sources, Observations, and Implications
+
+#### Source 1: Nike — NBA Standard Issue Collection
+
+**Publication date:** September 9, 2026
+
+**Original source:** [Nike's NBA Standard Issue Collection Reinvents Fan Wear](https://about.nike.com/en/newsroom/releases/nike-nba-standard-issue-collection-reinvents-fan-wear)
+
+**Observation:** Nike presents T-shirts through basketball culture and team identity. Its NBA Standard Issue collection covers all 30 teams and connects what players wear with how fans express their team loyalty. The collection includes bold, oversized graphics as well as more understated designs.
+
+**Implication for Thread & Story:** Clothing can communicate identity, interests, and belonging in addition to serving a practical purpose. Thread & Story can use distinctive designs to help customers express their individuality while maintaining a recognizable brand identity.
+
+#### Source 2: UNIQLO UT — YOASOBI Collaboration
+
+**Publication date:** July 22, 2026
+
+**Original source:** [YOASOBI × UT — Reunited After Five Years: Four Creators Capture the Essence of YOASOBI](https://www.uniqlo.com/us/en/news/topics/2026072201/)
+
+**Observation:** UNIQLO UT collaborated with the music duo YOASOBI and four creators who brought different artistic perspectives to the duo's identity. The article explains how music, visual design, and personal creative expression can come together through wearable T-shirt designs.
+
+**Implication for Thread & Story:** A T-shirt can communicate a story or an interest through its visual design. Thread & Story can use creative graphics, meaningful wording, and a consistent visual identity to connect clothing with personal expression.
+
+#### Source 3: UNIQLO UT — Jason Polan's Unfiltered New York
+
+**Publication date:** August 24, 2026
+
+**Original source:** [Jason Polan's Unfiltered New York](https://www.uniqlo.com/us/en/news/sp/topics/2026082402/)
+
+**Observation:** UNIQLO UT presents artwork by Jason Polan inspired by everyday New York experiences. The article highlights drawings of pizza, subway riders, museum visits, and familiar city scenes. The designs use illustrations, typography, and other visual details to communicate everyday stories.
+
+**Implication for Thread & Story:** Ordinary experiences, personal interests, and familiar surroundings can inspire distinctive designs. Thread & Story can develop clothing that communicates personality through relatable stories and creative visual details.
+
+### 2. Comparison of the Two Brand Positions
+
+**Nike:** The Nike example connects T-shirts with sport, basketball culture, team identity, and fan belonging. Its approach allows customers to express their connection to a sporting community.
+
+**UNIQLO UT:** The UNIQLO examples emphasize artistic and cultural collaborations. They use music, illustration, and everyday experiences to turn creative ideas into wearable designs.
+
+**Comparison:** Both brands demonstrate that T-shirts can communicate more than their practical function. Nike emphasizes sporting identity and community, while UNIQLO UT emphasizes cultural creativity, artistic expression, and everyday storytelling.
+
+### 3. Application to Thread & Story
+
+The research supports the central idea behind Thread & Story: **"Same Shirt. Different Story."**
+
+I want Thread & Story to communicate individuality and self-expression through clothing. The comparison suggests that T-shirt design can combine recognizable brand identity, meaningful visual elements, and everyday wearability.
+
+The research informs my design direction in four ways:
+
+- Maintain a clear and recognizable brand identity.
+- Use creative visual elements that communicate personality and stories.
+- Provide readable product information and straightforward navigation.
+- Develop designs that customers can relate to and wear in everyday settings.
+
+The intention is not to copy either brand, but to learn from how each connects clothing with identity, creativity, and customer experience.
+
+### 4. Personal Research and Verification Record
+
+**Access date:** December 6, 2026.
+
+I personally opened and reviewed the three official brand articles listed above. I checked their displayed titles and publication dates and reviewed the article content available in the browser.
+
+My observations focused on how each source presented T-shirt design, brand identity, cultural references, and personal expression.
+
+This research was based on published brand information and website observations. It did not include customer interviews, garment purchases, material-quality testing, formal usability testing, or actual sales data. The findings therefore represent observations of published brand sources rather than direct customer or product testing.
