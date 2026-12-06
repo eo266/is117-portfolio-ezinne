@@ -3,6 +3,7 @@
 ## Target Professional Role
 
 **Aspiring Information Technology Professional**
+
 My goal is to build a career in Information Technology, applying my developing technical skills, problem-solving abilities, and knowledge of digital systems to real-world challenges.
 
 ## Welcome
