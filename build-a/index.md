@@ -76,7 +76,7 @@ The project demonstrates my developing skills in website organization, documenta
 ## Professional Profiles
 
 - [My GitHub profile](https://github.com/eo266)
-- LinkedIn profile: To be added after verification.
+- [My LinkedIn profile](https://www.linkedin.com/in/ezinne-orekie-56193929b/)
 
 ## My Role and Use of AI
 
