@@ -17,9 +17,9 @@ features:
 
 ## Welcome to My Portfolio
 
-This portfolio presents my academic journey, selected projects, research activities, and developing professional skills.
+This portfolio brings together my academic work, individual and collaborative projects, research, and growing experience with digital tools. It highlights my developing skills in website creation, documentation, GitHub, digital design, and technology-supported problem-solving.
 
-It reflects my learning, creativity, and commitment to continuous improvement.
+It records my learning process, project contributions, and continuing development as I work toward a career in Information Technology.
 
 ## Compare Portfolio Approaches
 
