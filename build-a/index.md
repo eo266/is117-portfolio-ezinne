@@ -2,9 +2,8 @@
 
 ## Target Professional Role
 
-**Aspiring School Principal and Educational Leader**
-
-My goal is to become a school principal and educational leader. This portfolio presents my academic preparation, leadership interests, project experience, and developing professional capabilities as I prepare for a future school leadership position.
+**Aspiring Information Technology Professional**
+My goal is to build a career in Information Technology, applying my developing technical skills, problem-solving abilities, and knowledge of digital systems to real-world challenges.
 
 ## Welcome
 
