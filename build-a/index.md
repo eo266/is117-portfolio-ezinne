@@ -8,7 +8,7 @@ My goal is to build a career in Information Technology, applying my developing t
 
 ## Welcome
 
-Welcome to my professional portfolio. I am an educator and developing digital creator with interests in leadership, research, communication, and technology.
+Welcome to my professional portfolio. I am an aspiring IT professional developing skills in programming, databases, cybersecurity, and digital problem-solving. Through academic coursework and collaborative projects, I am building practical experience with technology tools and digital solutions.
 
 This portfolio presents selected academic projects, collaborative work, research, and developing digital skills. It is designed to help instructors, potential employers, and professional collaborators locate and understand my work.
 
