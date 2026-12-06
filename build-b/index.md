@@ -66,6 +66,8 @@ The project provides an opportunity to develop teamwork, communication, planning
 
 **Explore the project:**
 - [View the shared repository](https://github.com/ezinneorekie266/is117-thrillpass)
+-  [Read my Competitor and Reference Website Analysis](https://github.com/ezinneorekie266/is117-thrillpass/blob/main/docs/research/competitor-analysis.md)
+**My individual contribution:** I researched and compared three digital platforms: GetYourGuide and Viator as direct marketplace references for tours, activities, and experiences, and Groupon as an adjacent reference for local activities and promotional offers. My research documented website observations and information from published sources, with an initial geographic focus on New Jersey and nearby New York. The research did not include customer interviews, usability testing, or actual bookings.
 
 ### My Professional Portfolio Website
 
