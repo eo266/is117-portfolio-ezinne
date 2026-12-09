@@ -111,3 +111,22 @@ I personally opened and reviewed the three official brand articles listed above.
 My observations focused on how each source presented T-shirt design, brand identity, cultural references, and personal expression.
 
 This research was based on published brand information and website observations. It did not include customer interviews, garment purchases, material-quality testing, formal usability testing, or actual sales data. The findings therefore represent observations of published brand sources rather than direct customer or product testing.
+
+
+### 5. Development and Testing Record
+
+#### Build A: Expressive Storefront
+
+Build A focused on communicating the Thread & Story brand identity and creating an expressive shopping experience. Customers could view the T-shirt, select a size, and add the item to a demo shopping bag. The design emphasized the brand message, "Same Shirt. Different Story."
+
+#### Build B: Ordering-Focused Storefront
+
+Build B expanded the shopping experience by adding quantity selection, a running order total, a simulated checkout process, and order history. Customers could select a shirt size, choose a quantity from 1 to 10, and review their order total before placing a demo order.
+
+Testing confirmed that the selected order information remained available after refreshing the page. The quantity limit and required shirt-size selection were also tested.
+
+#### Development Decision
+
+Build B was selected as the preferred version for launch because it provides a more complete and practical ordering experience. Build A communicates the brand story effectively, while Build B makes the purchasing process clearer and more functional.
+
+The development process reflects the goal of combining recognizable brand identity, clear product information, and a straightforward customer experience.
